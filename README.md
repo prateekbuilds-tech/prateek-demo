@@ -1,4 +1,4 @@
 # prateek-demo
 This is my first Git Repository
 <br>
-Author - Prateek Kumar
+Author - Prateek Kumar(Nitian)
